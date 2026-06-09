@@ -1,0 +1,147 @@
+﻿<Window x:Class="Project_UP.ProductWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Project_UP"
+        mc:Ignorable="d"
+          Title="Товар"
+        Width="1024"
+        Height="600"
+        ResizeMode="NoResize"
+        WindowStartupLocation="CenterOwner"
+        Background="#F7F7FB">
+
+    <Grid Margin="20">
+
+        <Border Background="White"
+                CornerRadius="25">
+
+            <Grid>
+
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="90"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="80"/>
+                </Grid.RowDefinitions>
+
+                <!-- Шапка -->
+
+                <Border CornerRadius="25,25,0,0">
+
+                   
+
+                    <StackPanel VerticalAlignment="Center">
+
+                        <TextBlock Text="ЗК"
+                                   FontSize="36"
+                                   HorizontalAlignment="Center" 
+                                   Foreground="White"
+                                   FontFamily="Segoe Script"
+                                   FontWeight="Bold"/>
+
+                        <TextBlock Text="Товар"
+                                   FontSize="20"
+                                   FontWeight="Bold"
+                                   Foreground="White"
+                                   HorizontalAlignment="Center"/>
+
+                    </StackPanel>
+
+                </Border>
+
+                <!-- Поля -->
+
+                <ScrollViewer Grid.Row="1">
+
+                    <StackPanel Margin="25">
+
+                        <TextBlock Text="Наименование"/>
+                        <TextBox x:Name="txtName"
+                                 Height="35"
+                                 Margin="0,5,0,15"/>
+
+                        <TextBlock Text="Категория"/>
+                        <ComboBox x:Name="cbCategory"
+                                  Height="35"
+                                  Margin="0,5,0,15">
+
+                            <ComboBoxItem Content="Футболки"/>
+                            <ComboBoxItem Content="Джинсы"/>
+                            <ComboBoxItem Content="Куртки"/>
+                            <ComboBoxItem Content="Штаны"/>
+
+                        </ComboBox>
+
+                        <TextBlock Text="Размер"/>
+                        <ComboBox x:Name="cbSize"
+                                  Height="35"
+                                  Margin="0,5,0,15">
+
+                            <ComboBoxItem Content="XS"/>
+                            <ComboBoxItem Content="S"/>
+                            <ComboBoxItem Content="M"/>
+                            <ComboBoxItem Content="L"/>
+                            <ComboBoxItem Content="XL"/>
+                            <ComboBoxItem Content="XXL"/>
+
+                        </ComboBox>
+
+                        <TextBlock Text="Цена"/>
+                        <TextBox x:Name="txtPrice"
+                                 Height="35"
+                                 Margin="0,5,0,15"/>
+
+                        <TextBlock Text="Количество"/>
+                        <TextBox x:Name="txtQuantity"
+                                 Height="35"
+                                 Margin="0,5,0,15"/>
+
+                        <TextBlock Text="Сезон"/>
+                        <ComboBox x:Name="cbSeason"
+                                  Height="35"
+                                  Margin="0,5,0,15">
+
+                            <ComboBoxItem Content="Лето"/>
+                            <ComboBoxItem Content="Зима"/>
+                            <ComboBoxItem Content="Демисезон"/>
+
+                        </ComboBox>
+
+                    </StackPanel>
+
+                </ScrollViewer>
+                <StackPanel Grid.Row="2"
+                            Orientation="Horizontal"
+                            HorizontalAlignment="Center"
+                            VerticalAlignment="Center">
+
+                    <Button x:Name="btnSave"
+                            Content="Сохранить"
+                            Width="150"
+                            Height="40"
+                            Margin="5"
+                            Foreground="White"
+                            Background="#878BBF"
+                            BorderThickness="0"
+                            Click="btnSave_Click">
+
+                        
+                    </Button>
+
+                    <Button Content="Отмена"
+
+                            Width="150"
+                            Height="40"
+                            Margin="5"
+                            Background="#D8CAD5"
+                            IsCancel="True"/>
+
+                </StackPanel>
+
+            </Grid>
+
+        </Border>
+
+    </Grid>
+</Window>
